@@ -1,4 +1,4 @@
-export default function TabButton({children,onselect,isselected}){
+export default function TabButton({children,isselected,...props}){
 
-  return <li><button className={isselected?"active": undefined} onClick={onselect}>{children}</button></li>;
+  return <li><button className={isselected?"active": undefined} {...props}>{children}</button></li>;
 }
