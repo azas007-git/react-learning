@@ -17,7 +17,8 @@ export default function Examples(){
     <Section id="examples" title={Examples}>
           
          
-            <Tabs button={<><TabButton
+            <Tabs 
+            button={<><TabButton
             isselected = {selectedvalue==='components'} 
             onClick={()=>handleSelect('components')}>Components</TabButton>
             <TabButton 
